@@ -1,0 +1,24 @@
+# Private local configuration and unreviewed captures
+.env
+.env.*
+!.env.example
+*.local
+*.local.json
+*.postman_environment.json
+!postman/*.example.postman_environment.json
+private/
+evidence/raw/
+*.har
+*.pem
+*.key
+*.pfx
+playwright/.auth/
+storageState*.json
+
+# Local development and generated outputs
+node_modules/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
+~$*

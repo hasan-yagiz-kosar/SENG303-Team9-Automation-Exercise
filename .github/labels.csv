@@ -1,0 +1,12 @@
+name,color,description
+severity: Critical,B60205,Core flow unavailable with no workaround
+severity: High,D93F0B,Core flow gives an incorrect result or requires a workaround
+severity: Average,FBCA04,Secondary path or validation problem
+severity: Low,0E8A16,Cosmetic or wording problem
+feature: F1,1D76DB,Registration and account management
+feature: F2,0052CC,Login and logout
+feature: F3,5319E7,Product search and filters
+feature: F4,006B75,Shopping cart and checkout entry
+component: API,0075CA,REST API behavior
+component: UI,7057FF,Web interface behavior
+component: Cross-validation,006B75,Consistency between the UI and API
