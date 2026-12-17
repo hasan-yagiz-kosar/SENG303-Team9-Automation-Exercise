@@ -1,0 +1,17 @@
+{
+  "info": {
+    "name": "Team 9 - Automation Exercise API",
+    "description": "Select the Team 9 - Automation Exercise environment. Start each request URL with {{baseUrl}}/api/. Keep credentials and disposable account values local.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Manual API Tests",
+      "item": []
+    },
+    {
+      "name": "UI-API Cross-Validation",
+      "item": []
+    }
+  ]
+}
