@@ -1,0 +1,14 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T205654_firefox_a1",
+  "stage": "Login attempt after API 12 deletion",
+  "browser": "Firefox 162.0.1 (tester reported)",
+  "screenshotTime": "2026-12-20T21:04:10.7628761+03:00",
+  "evidence": "20261220T205654_firefox_a1_after_ui.png",
+  "page": "Automation Exercise login page",
+  "sameEmailAsDeleteRequest": true,
+  "errorMessage": "Your email or password is incorrect!",
+  "signedInHeaderVisible": false,
+  "signupLoginVisible": true,
+  "notes": "The email in the login form matches the deleted TD-X4 account ending in 473. The password is masked."
+}

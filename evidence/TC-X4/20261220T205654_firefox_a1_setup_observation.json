@@ -1,0 +1,15 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T205654_firefox_a1",
+  "stage": "Setup for the Firefox repeat: create a separate disposable account",
+  "request": "POST /api/createAccount",
+  "screenshotTime": "2026-12-20T20:56:54.1126687+03:00",
+  "evidence": "20261220T205654_firefox_a1_setup_api.png",
+  "httpStatus": 200,
+  "responseBody": {
+    "responseCode": 201,
+    "message": "User created!"
+  },
+  "browserForUi": "Firefox 162.0.1 (tester reported)",
+  "notes": "The tester confirmed the Firefox TD-X4 address ended in 473. The creation screenshot omits the email. The deletion and rejected login screenshots show the same address."
+}

@@ -1,0 +1,13 @@
+{
+  "caseId": "TC-API-009",
+  "runId": "20261220T203556_a1",
+  "stage": "Profile after the duplicate registration attempt",
+  "request": "GET /api/getUserDetailByEmail",
+  "screenshotTime": "2026-12-20T20:39:35.9621677+03:00",
+  "evidence": "20261220T203556_a1_after_api.png",
+  "httpStatus": 200,
+  "responseFile": "20261220T203556_a1_after_response.json",
+  "comparedWith": "20261220T203556_a1_before_response.json",
+  "fieldsCompared": 16,
+  "changedFields": []
+}

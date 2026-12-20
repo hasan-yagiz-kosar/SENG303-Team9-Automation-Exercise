@@ -1,0 +1,12 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T205654_firefox_a1",
+  "stage": "Successful sign-in before deletion",
+  "browser": "Firefox 162.0.1 (tester reported)",
+  "screenshotTime": "2026-12-20T21:00:27.4649605+03:00",
+  "evidence": "20261220T205654_firefox_a1_before_ui.png",
+  "page": "Automation Exercise home page",
+  "signedInHeader": "Logged in as Demo Nine",
+  "logoutLinkVisible": true,
+  "notes": "The screenshot shows a signed-in session. The account email and subsequent logout are not visible."
+}

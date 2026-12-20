@@ -1,0 +1,11 @@
+{
+  "caseId": "TC-API-009",
+  "runId": "20261220T203556_a1",
+  "stage": "Duplicate registration attempt",
+  "request": "POST /api/createAccount",
+  "screenshotTime": "2026-12-20T20:38:46.2090570+03:00",
+  "evidence": "20261220T203556_a1_duplicate_api.png",
+  "httpStatus": 200,
+  "responseFile": "20261220T203556_a1_duplicate_response.json",
+  "notes": "The duplicate registration response is visible. The name and email fields are outside the visible part of the form."
+}

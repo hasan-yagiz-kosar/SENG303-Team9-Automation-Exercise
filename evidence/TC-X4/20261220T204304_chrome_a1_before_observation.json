@@ -1,0 +1,11 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T204304_chrome_a1",
+  "stage": "Successful sign-in before deletion",
+  "screenshotTime": "2026-12-20T20:45:23.5920060+03:00",
+  "evidence": "20261220T204304_chrome_a1_before_ui.png",
+  "page": "Automation Exercise home page",
+  "signedInHeader": "Logged in as Demo Nine",
+  "logoutLinkVisible": true,
+  "notes": "The screenshot shows a signed-in session. The account email, browser version and subsequent logout are not visible."
+}

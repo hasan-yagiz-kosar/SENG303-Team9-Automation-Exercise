@@ -1,0 +1,76 @@
+{
+  "caseId": "TC-X1",
+  "result": "Pass",
+  "caseOwner": "Seva Kaya",
+  "apiTester": "Hasan Yağız Koşar",
+  "source": "Manual Postman screenshots. Response fields transcribed from the two images.",
+  "request": "GET /api/getUserDetailByEmail?email=team9.seva.01@example.com",
+  "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300, automationexercise.com as deployed on 20 December 2026",
+  "timeSource": "Istanbul screenshot file timestamps. Registration times are from the TC-REG-001 execution log.",
+  "expected": "Manual Suite v1.0, TC-X1 and TD-X1. HTTP 200, JSON responseCode 200 and all 14 specified profile fields matching the registration. February is represented as 2.",
+  "defectId": null,
+  "attempts": [
+    {
+      "runId": "20261220T183201_a1",
+      "registrationTime": "2026-12-20T17:51+03:00",
+      "screenshotTime": "2026-12-20T18:32:01+03:00",
+      "evidence": "20261220T183201_a1_api.png",
+      "httpStatus": 200,
+      "responseTimeMs": 855,
+      "responseBody": {
+        "responseCode": 200,
+        "user": {
+          "id": 3437428,
+          "name": "Seva Test",
+          "email": "team9.seva.01@example.com",
+          "title": "Mrs",
+          "birth_day": "28",
+          "birth_month": "2",
+          "birth_year": "2001",
+          "first_name": "Seva",
+          "last_name": "Test",
+          "company": "",
+          "address1": "12 Test Street",
+          "country": "Canada",
+          "state": "Ontario",
+          "city": "Toronto",
+          "zipcode": "M5V2T6",
+          "address2": ""
+        }
+      },
+      "originalResult": "Fail",
+      "disposition": "Void. Seva confirmed that she left Company empty at registration. The other 13 required fields matched. She deleted the first account and registered again."
+    },
+    {
+      "runId": "20261220T235842_a2",
+      "registrationTime": "2026-12-20T18:52+03:00",
+      "screenshotTime": "2026-12-20T23:58:42+03:00",
+      "evidence": "20261220T235842_a2_api.png",
+      "httpStatus": 200,
+      "responseTimeMs": 892,
+      "responseBody": {
+        "responseCode": 200,
+        "user": {
+          "id": 3437793,
+          "name": "Seva Test",
+          "email": "team9.seva.01@example.com",
+          "title": "Mrs",
+          "birth_day": "28",
+          "birth_month": "2",
+          "birth_year": "2001",
+          "first_name": "Seva",
+          "last_name": "Test",
+          "company": "Team9 QA",
+          "address1": "12 Test Street",
+          "country": "Canada",
+          "state": "Ontario",
+          "city": "Toronto",
+          "zipcode": "M5V2T6",
+          "address2": ""
+        }
+      },
+      "result": "Pass",
+      "disposition": "All 14 expected profile fields matched the corrected registration, including company Team9 QA."
+    }
+  ]
+}

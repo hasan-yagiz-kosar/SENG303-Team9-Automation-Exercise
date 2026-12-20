@@ -1,0 +1,13 @@
+{
+  "caseId": "TC-API-006",
+  "stage": "Prerequisite only: create the dedicated login account",
+  "request": "POST /api/createAccount",
+  "screenshotTime": "2026-12-20T20:25:36.1301575+03:00",
+  "evidence": "20261220T202536_a1_setup_api.png",
+  "httpStatus": 200,
+  "responseBody": {
+    "responseCode": 201,
+    "message": "User created!"
+  },
+  "notes": "The tester confirmed the TD-API-006 address ended in 123. The email is outside this screenshot. The tester later confirmed cleanup."
+}

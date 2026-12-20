@@ -1,0 +1,14 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T204304_chrome_a1",
+  "stage": "Setup for the Chrome attempt: create a disposable test account",
+  "request": "POST /api/createAccount",
+  "screenshotTime": "2026-12-20T20:43:04.5962568+03:00",
+  "evidence": "20261220T204304_chrome_a1_setup_api.png",
+  "httpStatus": 200,
+  "responseBody": {
+    "responseCode": 201,
+    "message": "User created!"
+  },
+  "notes": "Registration succeeded. The email address is outside the visible part of the form. Verify login before deletion."
+}

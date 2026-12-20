@@ -1,0 +1,11 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T204304_chrome_a1",
+  "stage": "API 12 deletion before the fresh browser login attempt",
+  "request": "DELETE /api/deleteAccount",
+  "formData": "TD-X4 email and password fields. The screenshot shows the designated test email and a placeholder in the password field.",
+  "screenshotTime": "2026-12-20T20:47:22.8918523+03:00",
+  "evidence": "20261220T204304_chrome_a1_delete_api.png",
+  "httpStatus": 200,
+  "responseFile": "20261220T204304_chrome_a1_delete_response.json"
+}

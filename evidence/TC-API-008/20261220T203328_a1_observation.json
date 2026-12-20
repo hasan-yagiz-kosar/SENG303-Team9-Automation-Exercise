@@ -1,0 +1,12 @@
+{
+  "caseId": "TC-API-008",
+  "runId": "20261220T203328_a1",
+  "source": "Manual Postman screenshot",
+  "screenshotTime": "2026-12-20T20:33:28.4950739+03:00",
+  "method": "POST",
+  "url": "https://automationexercise.com/api/verifyLogin",
+  "formData": "Unused TD-API-008 synthetic email and a nonempty test password. Values withheld.",
+  "httpStatus": 200,
+  "responseBody": "20261220T203328_a1_response.json",
+  "responseTimeMs": 990
+}

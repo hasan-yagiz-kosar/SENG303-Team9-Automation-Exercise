@@ -1,0 +1,42 @@
+{
+  "runId": "20261220T184436_a1",
+  "scope": "Manual smoke checks before PR-API. Excluded from the 48 test case results.",
+  "tester": "Hasan Yağız Koşar",
+  "site": "https://automationexercise.com",
+  "date": "2026-12-20",
+  "timeZone": "Europe/Istanbul",
+  "timeSource": "Screenshot file timestamps. The run ID uses the first evidence timestamp. Exact request and browser action times were not recorded.",
+  "environment": {
+    "api": "Postman Desktop 12.41.3 on Windows 11",
+    "ui": "Private browsing window. Browser and version not confirmed by tester."
+  },
+  "home": {
+    "result": "Pass",
+    "observation": "Tester confirmed the home page loaded without errors."
+  },
+  "api": {
+    "result": "Pass",
+    "request": "GET /api/productsList",
+    "httpStatus": 200,
+    "responseCode": 200,
+    "productCount": 34,
+    "observation": "Each product in the full JSON supplied by the tester had an ID and a nonblank name. The screenshot shows the HTTP status and the beginning of the payload.",
+    "evidence": "20261220T184436_a1_api.png",
+    "evidenceTime": "18:44:36"
+  },
+  "login": {
+    "result": "Pass",
+    "observation": "Tester confirmed sign-out and sign-in. The cart page showed Logged in as Demo Nine.",
+    "evidence": "20261220T184436_a1_ui.png",
+    "evidenceTime": "19:05:03"
+  },
+  "cart": {
+    "result": "Pass",
+    "product": "Blue Top",
+    "quantity": 1,
+    "unitPrice": "Rs. 500",
+    "total": "Rs. 500",
+    "evidence": "20261220T184436_a1_ui.png",
+    "evidenceTime": "19:05:03"
+  }
+}

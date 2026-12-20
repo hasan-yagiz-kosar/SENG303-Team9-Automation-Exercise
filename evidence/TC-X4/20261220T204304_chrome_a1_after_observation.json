@@ -1,0 +1,13 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T204304_chrome_a1",
+  "stage": "Login attempt after API 12 deletion",
+  "screenshotTime": "2026-12-20T20:49:02.8036214+03:00",
+  "evidence": "20261220T204304_chrome_a1_after_ui.png",
+  "page": "Automation Exercise login page",
+  "sameEmailAsDeleteRequest": true,
+  "errorMessage": "Your email or password is incorrect!",
+  "signedInHeaderVisible": false,
+  "signupLoginVisible": true,
+  "notes": "The email in the login form matches the deleted TD-X4 account. The password is masked."
+}

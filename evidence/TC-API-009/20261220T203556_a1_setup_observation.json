@@ -1,0 +1,14 @@
+{
+  "caseId": "TC-API-009",
+  "runId": "20261220T203556_a1",
+  "stage": "Setup: initial account creation",
+  "request": "POST /api/createAccount",
+  "screenshotTime": "2026-12-20T20:35:56.5902930+03:00",
+  "evidence": "20261220T203556_a1_setup_api.png",
+  "httpStatus": 200,
+  "responseBody": {
+    "responseCode": 201,
+    "message": "User created!"
+  },
+  "notes": "The screenshot confirms initial registration. The original profile will be checked via API 14 before the duplicate attempt."
+}

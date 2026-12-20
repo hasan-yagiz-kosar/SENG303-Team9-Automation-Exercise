@@ -1,0 +1,21 @@
+{
+  "responseCode": 200,
+  "user": {
+    "id": 3438224,
+    "name": "Demo Nine",
+    "email": "team9.duplicate.20261220T203406105@example.com",
+    "title": "Mr",
+    "birth_day": "15",
+    "birth_month": "5",
+    "birth_year": "1995",
+    "first_name": "Demo",
+    "last_name": "Nine",
+    "company": "Example Lab",
+    "address1": "100 Example Lane",
+    "address2": "Unit 9",
+    "country": "United States",
+    "state": "California",
+    "city": "Testville",
+    "zipcode": "94043"
+  }
+}

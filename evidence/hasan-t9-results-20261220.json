@@ -1,0 +1,227 @@
+{
+  "title": "Team 9 manual test execution — Hasan Yağız Koşar",
+  "date": "2026-12-20",
+  "timeZone": "Europe/Istanbul",
+  "source": "Team 9 Manual Test Suite, Execution Log A42:I51",
+  "cleanup": "Hasan confirmed that he deleted all remaining synthetic accounts from his runs. Both TC-X4 deletions also have API and UI evidence.",
+  "timeSource": "Screenshot file timestamps",
+  "counts": {
+    "assigned": 10,
+    "executed": 10,
+    "pass": 9,
+    "fail": 1
+  },
+  "scope": "Each case counts once. TC-API-004 includes its confirmation attempt. TC-X4 covers Chrome and Firefox on separate accounts. Smoke checks and support for other case owners are excluded.",
+  "smokeEvidence": [
+    "evidence/SMOKE-API/20261220T184436_a1_api.png",
+    "evidence/SMOKE-API/20261220T184436_a1_smoke.json",
+    "evidence/SMOKE-API/20261220T184436_a1_ui.png"
+  ],
+  "cases": [
+    {
+      "caseId": "TC-API-001",
+      "result": "Pass",
+      "actual": "GET /api/productsList returned HTTP 200 OK and JSON responseCode 200. All 34 products had an id and a nonblank name.",
+      "dateAndTime": "20.12.2026 19:09:21 (Istanbul, screenshot timestamp)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T190921_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-001/20261220T190921_a1_api.png",
+        "evidence/TC-API-001/20261220T190921_a1_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-002",
+      "result": "Pass",
+      "actual": "POST /api/productsList returned HTTP 200 OK, JSON responseCode 405 and \"This request method is not supported.\" on both attempts. The first screenshot did not show the request body setting. Attempt 2 confirmed no query parameters and Body set to none.",
+      "dateAndTime": "a1 20.12.2026 20:07:05\na2 20.12.2026 20:08:38\n(Istanbul, screenshot timestamps)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T200705_a1",
+        "20261220T200838_a2"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-002/20261220T200705_a1_api.png",
+        "evidence/TC-API-002/20261220T200705_a1_response.json",
+        "evidence/TC-API-002/20261220T200838_a2_api.png",
+        "evidence/TC-API-002/20261220T200838_a2_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-003",
+      "result": "Pass",
+      "actual": "GET /api/brandsList returned HTTP 200 OK and JSON responseCode 200. All 34 entries had an id and a nonblank brand name.",
+      "dateAndTime": "20.12.2026 20:10:43 (Istanbul, screenshot timestamp)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T201043_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-003/20261220T201043_a1_api.png",
+        "evidence/TC-API-003/20261220T201043_a1_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-004",
+      "result": "Fail",
+      "actual": "Both attempts (2/2): POST /api/searchProduct with search_product=top returned HTTP 200 OK and JSON responseCode 200. Each returned 14 products. All 12 names in TD-F3-01 appeared once, plus \"Little Girls Mr. Panda Shirt\" (ID 18) and \"Colour Blocked Shirt – Sky Blue\" (ID 24). Both extra products are in Tops & Shirts.",
+      "dateAndTime": "a1 20.12.2026 20:14:34\na2 20.12.2026 20:19:20\n(Istanbul, screenshot timestamps)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": "DEF-002",
+      "reRun": "Fail",
+      "runIds": [
+        "20261220T201434_a1",
+        "20261220T201920_a2"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-004/20261220T201434_a1_api.png",
+        "evidence/TC-API-004/20261220T201434_a1_response.json",
+        "evidence/TC-API-004/20261220T201920_a2_api.png",
+        "evidence/TC-API-004/20261220T201920_a2_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-005",
+      "result": "Pass",
+      "actual": "POST /api/searchProduct with no query parameters or form fields returned HTTP 200 OK, JSON responseCode 400 and the exact message \"Bad request, search_product parameter is missing in POST request.\"",
+      "dateAndTime": "20.12.2026 20:21:29 (Istanbul, screenshot timestamp)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T202129_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-005/20261220T202129_a1_api.png",
+        "evidence/TC-API-005/20261220T202129_a1_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-006",
+      "result": "Pass",
+      "actual": "Setup: POST /api/createAccount returned HTTP 200, JSON responseCode 201 and \"User created!\" POST /api/verifyLogin with the registered test account returned HTTP 200 OK, JSON responseCode 200 and the exact message \"User exists!\"",
+      "dateAndTime": "Setup 20.12.2026 20:25:36\nLogin 20.12.2026 20:28:31\n(Istanbul, screenshot timestamps)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T202831_a1",
+        "20261220T202536_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-006/20261220T202536_a1_setup_api.png",
+        "evidence/TC-API-006/20261220T202536_a1_setup_observation.json",
+        "evidence/TC-API-006/20261220T202831_a1_api.png",
+        "evidence/TC-API-006/20261220T202831_a1_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-007",
+      "result": "Pass",
+      "actual": "POST /api/verifyLogin with only the password field and no email returned HTTP 200 OK, JSON responseCode 400 and the exact message \"Bad request, email or password parameter is missing in POST request.\"",
+      "dateAndTime": "20.12.2026 20:30:58 (Istanbul, screenshot timestamp)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T203058_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-007/20261220T203058_a1_api.png",
+        "evidence/TC-API-007/20261220T203058_a1_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-008",
+      "result": "Pass",
+      "actual": "POST /api/verifyLogin with an unregistered synthetic email and a nonempty test password returned HTTP 200 OK, JSON responseCode 404 and the exact message \"User not found!\"",
+      "dateAndTime": "20.12.2026 20:33:28 (Istanbul, screenshot timestamp)",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T203328_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-008/20261220T203328_a1_observation.json",
+        "evidence/TC-API-008/20261220T203328_a1_response.json"
+      ]
+    },
+    {
+      "caseId": "TC-API-009",
+      "result": "Pass",
+      "actual": "POST /api/createAccount rejected the duplicate email with HTTP 200, JSON responseCode 400 and \"Email already exists!\" Both API 14 lookups returned HTTP 200 and JSON responseCode 200. All 16 user fields matched, including ID 3438224 and name \"Demo Nine\".",
+      "dateAndTime": "20.12.2026 (Istanbul, screenshot timestamps)\nSetup 20:35:56 · Before 20:37:30\nDuplicate 20:38:46 · After 20:39:35",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Postman Desktop 12.41.3 on Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T203556_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-API-009/20261220T203556_a1_after_api.png",
+        "evidence/TC-API-009/20261220T203556_a1_after_observation.json",
+        "evidence/TC-API-009/20261220T203556_a1_after_response.json",
+        "evidence/TC-API-009/20261220T203556_a1_before_api.png",
+        "evidence/TC-API-009/20261220T203556_a1_before_observation.json",
+        "evidence/TC-API-009/20261220T203556_a1_before_response.json",
+        "evidence/TC-API-009/20261220T203556_a1_duplicate_api.png",
+        "evidence/TC-API-009/20261220T203556_a1_duplicate_observation.json",
+        "evidence/TC-API-009/20261220T203556_a1_duplicate_response.json",
+        "evidence/TC-API-009/20261220T203556_a1_setup_api.png",
+        "evidence/TC-API-009/20261220T203556_a1_setup_observation.json"
+      ]
+    },
+    {
+      "caseId": "TC-X4",
+      "result": "Pass",
+      "actual": "Chrome and Firefox passed using separate accounts. Each showed \"Logged in as Demo Nine\" before deletion. Both DELETE /api/deleteAccount requests returned HTTP 200, JSON responseCode 200 and \"Account deleted!\" Both subsequent login attempts showed \"Your email or password is incorrect!\" with no signed-in header.",
+      "dateAndTime": "20.12.2026 (Istanbul, screenshot timestamps)\nChrome · Setup 20:43:04 · Login 20:45:23\nDelete 20:47:22 · Rejected login 20:49:02\nFirefox · Setup 20:56:54 · Login 21:00:27\nDelete 21:02:39 · Rejected login 21:04:10",
+      "tester": "Hasan Yağız Koşar",
+      "environment": "Google Chrome for Windows 159.0.8154.112/.113 (reported, exact patch unconfirmed), Mozilla Firefox 162.0.1, Postman Desktop 12.41.3 and Windows 11 build 26300. Manual run against automationexercise.com as deployed on 20.12.2026.",
+      "defectId": null,
+      "reRun": null,
+      "runIds": [
+        "20261220T204304_chrome_a1",
+        "20261220T205654_firefox_a1"
+      ],
+      "evidenceFiles": [
+        "evidence/TC-X4/20261220T204304_chrome_a1_after_observation.json",
+        "evidence/TC-X4/20261220T204304_chrome_a1_after_ui.png",
+        "evidence/TC-X4/20261220T204304_chrome_a1_before_observation.json",
+        "evidence/TC-X4/20261220T204304_chrome_a1_before_ui.png",
+        "evidence/TC-X4/20261220T204304_chrome_a1_delete_api.png",
+        "evidence/TC-X4/20261220T204304_chrome_a1_delete_observation.json",
+        "evidence/TC-X4/20261220T204304_chrome_a1_delete_response.json",
+        "evidence/TC-X4/20261220T204304_chrome_a1_setup_api.png",
+        "evidence/TC-X4/20261220T204304_chrome_a1_setup_observation.json",
+        "evidence/TC-X4/20261220T205654_firefox_a1_after_observation.json",
+        "evidence/TC-X4/20261220T205654_firefox_a1_after_ui.png",
+        "evidence/TC-X4/20261220T205654_firefox_a1_before_observation.json",
+        "evidence/TC-X4/20261220T205654_firefox_a1_before_ui.png",
+        "evidence/TC-X4/20261220T205654_firefox_a1_delete_api.png",
+        "evidence/TC-X4/20261220T205654_firefox_a1_delete_observation.json",
+        "evidence/TC-X4/20261220T205654_firefox_a1_delete_response.json",
+        "evidence/TC-X4/20261220T205654_firefox_a1_setup_api.png",
+        "evidence/TC-X4/20261220T205654_firefox_a1_setup_observation.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "caseId": "TC-X4",
+  "runId": "20261220T205654_firefox_a1",
+  "stage": "API 12 deletion before the fresh Firefox login attempt",
+  "request": "DELETE /api/deleteAccount",
+  "formData": "The TD-X4 email ends in 473 and matches the address confirmed by the tester. A placeholder is visible in the password field.",
+  "screenshotTime": "2026-12-20T21:02:39.8049186+03:00",
+  "evidence": "20261220T205654_firefox_a1_delete_api.png",
+  "httpStatus": 200,
+  "responseFile": "20261220T205654_firefox_a1_delete_response.json"
+}
