@@ -1,0 +1,44 @@
+{
+  "caseId": "TC-X2",
+  "status": "Pass",
+  "suite": "Manual Suite v1.0 - 20.12.2026",
+  "testers": {
+    "API": "Hasan Yağız Koşar",
+    "UI": "Muhammed Eren Yanık"
+  },
+  "execution": "Hasan manually sent the two API 11 requests in Postman. Eren manually entered the same credentials in the separate Chrome and Firefox sessions.",
+  "dataVariation": "Hasan used two fresh timestamped example.com addresses with the prefix team9.login instead of the frozen TD-X2 team9.create prefix. The synthetic TD-API-BASE account profile, name Demo Nine and exact credentials were kept consistent across API/UI for each browser. Resolved credentials are redacted.",
+  "chrome": {
+    "api": {
+      "httpStatus": 200,
+      "responseCode": 201,
+      "message": "User created!",
+      "screenshot": "Chrome-api.jpg",
+      "sourceScreenshotFilename": "Ekran görüntüsü 2026-12-20 213133.png"
+    },
+    "ui": {
+      "browser": "Chrome for Testing 159.0.8154.112 (human manual interaction)",
+      "observedAtIstanbul": "20.12.2026 21:55:28",
+      "result": "Pass",
+      "observation": "Eren manually signed in using Hasan's first Postman-created account. Screenshot shows Logged in as Demo Nine and Chrome for Testing 159.0.8154.112 banner.",
+      "screenshot": "Chrome-ui.jpg"
+    }
+  },
+  "firefox": {
+    "api": {
+      "httpStatus": 200,
+      "responseCode": 201,
+      "message": "User created!",
+      "screenshot": "Firefox-api.jpg",
+      "sourceScreenshotFilename": "Ekran görüntüsü 2026-12-20 213300.png"
+    },
+    "ui": {
+      "browser": "Mozilla Firefox 162.0.1 (human manual interaction)",
+      "observedAtIstanbul": "20.12.2026 21:57:04",
+      "result": "Pass",
+      "observation": "Eren manually signed in using Hasan's second Postman-created account. Screenshot shows Logged in as Demo Nine in Firefox.",
+      "screenshot": "Firefox-ui.jpg"
+    }
+  },
+  "cleanup": "Case owner to log out; Hasan coordinates deletion of the two disposable API-created accounts after dependent runs."
+}
