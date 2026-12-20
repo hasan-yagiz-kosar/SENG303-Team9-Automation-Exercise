@@ -1,0 +1,31 @@
+{
+  "caseId": "TC-LOGIN-008",
+  "status": "Pass",
+  "tester": "Muhammed Eren Yanık",
+  "executionMethod": "Human manual browser interaction by Eren; Codex recorded user-provided observations and screenshots.",
+  "browserVersions": {
+    "chrome": "Chrome for Testing 159.0.8154.112",
+    "firefox": "Mozilla Firefox 162.0.1"
+  },
+  "applicationDate": "20 December 2026",
+  "timeZone": "Europe/Istanbul",
+  "evidenceNote": "Screenshots supplied by Eren. Email fields redacted in repository copies. Local original screenshots retained.",
+  "chrome": {
+    "caseId": "TC-LOGIN-008",
+    "time": "20.12.2026 18:54:46",
+    "result": "Pass",
+    "actual": "Eren manually added Blue Top qty 2 unit Rs.500 total Rs.1000 and Men Tshirt qty 1 unit Rs.400 total Rs.400 while signed out. After manual sign-in, both line items, quantities and prices remained identical. Logged in as Eren Test visible.",
+    "file": "Chrome-after.jpg",
+    "beforeFile": "Chrome-before.jpg",
+    "beforeTime": "20.12.2026 18:53:47"
+  },
+  "firefox": {
+    "caseId": "TC-LOGIN-008",
+    "time": "20.12.2026 19:14:10",
+    "result": "Pass",
+    "actual": "Eren manually added Blue Top qty 2 unit Rs.500 total Rs.1000 and Men Tshirt qty 1 unit Rs.400 total Rs.400 while signed out. After manual sign-in, both line items, quantities and prices remained identical. Logged in as Eren Test visible.",
+    "file": "Firefox-after.jpg",
+    "beforeFile": "Firefox-before.jpg",
+    "beforeTime": "20.12.2026 19:12:57"
+  }
+}

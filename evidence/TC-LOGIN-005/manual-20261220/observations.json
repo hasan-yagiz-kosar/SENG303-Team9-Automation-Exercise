@@ -1,0 +1,35 @@
+{
+  "caseId": "TC-LOGIN-005",
+  "status": "Fail",
+  "tester": "Muhammed Eren Yanık",
+  "executionMethod": "Human manual browser interaction by Eren; Codex recorded user-provided observations and screenshots.",
+  "browserVersions": {
+    "chrome": "Chrome for Testing 159.0.8154.112",
+    "firefox": "Mozilla Firefox 162.0.1"
+  },
+  "applicationDate": "20 December 2026",
+  "timeZone": "Europe/Istanbul",
+  "evidenceNote": "Screenshots supplied by Eren. Email fields redacted in repository copies. Local original screenshots retained.",
+  "chrome": {
+    "caseId": "TC-LOGIN-005",
+    "time": "20.12.2026 18:44:38",
+    "result": "Fail",
+    "actual": "Eren manually entered registered email with domain @EXAMPLE.COM and correct password. Error message Your email or password is incorrect! displayed and signed-in header absent.",
+    "file": "Chrome-a1.jpg",
+    "rerunPending": false,
+    "rerunTime": "20.12.2026 18:45:24",
+    "rerunResult": "Fail",
+    "rerunFile": "Chrome-a2.jpg"
+  },
+  "firefox": {
+    "caseId": "TC-LOGIN-005",
+    "time": "20.12.2026 19:09:50",
+    "result": "Fail",
+    "actual": "Eren manually entered registered email with domain @EXAMPLE.COM and correct password. Error message Your email or password is incorrect! displayed and signed-in header absent.",
+    "file": "Firefox-a1.jpg",
+    "rerunPending": false,
+    "rerunTime": "20.12.2026 19:10:24",
+    "rerunResult": "Fail",
+    "rerunFile": "Firefox-a2.jpg"
+  }
+}

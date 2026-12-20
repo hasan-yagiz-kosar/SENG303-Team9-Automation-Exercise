@@ -1,0 +1,27 @@
+{
+  "caseId": "TC-LOGIN-004",
+  "status": "Pass",
+  "tester": "Muhammed Eren Yanık",
+  "executionMethod": "Human manual browser interaction by Eren; Codex recorded user-provided observations and screenshots.",
+  "browserVersions": {
+    "chrome": "Chrome for Testing 159.0.8154.112",
+    "firefox": "Mozilla Firefox 162.0.1"
+  },
+  "applicationDate": "20 December 2026",
+  "timeZone": "Europe/Istanbul",
+  "evidenceNote": "Screenshots supplied by Eren. Email fields redacted in repository copies. Local original screenshots retained.",
+  "chrome": {
+    "caseId": "TC-LOGIN-004",
+    "time": "20.12.2026 18:43:48",
+    "result": "Pass",
+    "actual": "Eren manually entered unused email and wrong password. Error message Your email or password is incorrect! displayed and signed-in header absent.",
+    "file": "Chrome-a1.jpg"
+  },
+  "firefox": {
+    "caseId": "TC-LOGIN-004",
+    "time": "20.12.2026 19:09:17",
+    "result": "Pass",
+    "actual": "Eren manually entered unused email and wrong password. Error message Your email or password is incorrect! displayed and signed-in header absent.",
+    "file": "Firefox-a1.jpg"
+  }
+}

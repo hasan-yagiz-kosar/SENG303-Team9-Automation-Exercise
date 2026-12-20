@@ -1,0 +1,27 @@
+{
+  "caseId": "TC-LOGIN-006",
+  "status": "Pass",
+  "tester": "Muhammed Eren Yanık",
+  "executionMethod": "Human manual browser interaction by Eren; Codex recorded user-provided observations and screenshots.",
+  "browserVersions": {
+    "chrome": "Chrome for Testing 159.0.8154.112",
+    "firefox": "Mozilla Firefox 162.0.1"
+  },
+  "applicationDate": "20 December 2026",
+  "timeZone": "Europe/Istanbul",
+  "evidenceNote": "Screenshots supplied by Eren. Email fields redacted in repository copies. Local original screenshots retained.",
+  "chrome": {
+    "caseId": "TC-LOGIN-006",
+    "time": "20.12.2026 18:46:07",
+    "result": "Pass",
+    "actual": "Eren manually left Password empty and clicked Login. Chrome displayed the native required-field prompt Lütfen bu alanı doldurun. on Password; signed-in header absent. Previous error remained visible behind prompt.",
+    "file": "Chrome-a1.jpg"
+  },
+  "firefox": {
+    "caseId": "TC-LOGIN-006",
+    "time": "20.12.2026 19:11:01",
+    "result": "Pass",
+    "actual": "Eren manually left Password empty and clicked Login. Firefox displayed native required-field prompt Please fill out this field. on Password and signed-in header absent. Previous error remained visible behind prompt.",
+    "file": "Firefox-a1.jpg"
+  }
+}
