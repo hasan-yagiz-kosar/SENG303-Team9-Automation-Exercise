@@ -1,0 +1,43 @@
+{
+  "id": "20261220T175651208_firefox_a3",
+  "caseId": "TC-LOGIN-007",
+  "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+  "browserName": "firefox",
+  "attempt": "a3",
+  "startedAt": "2026-12-20T14:56:51.208Z",
+  "timeIstanbul": "20/12/2026, 17:56:51",
+  "evidence": [
+    "TC-LOGIN-007/20261220T175651208_firefox_a3_ui_signed_in.jpg",
+    "TC-LOGIN-007/20261220T175651208_firefox_a3_ui_signed_out.jpg",
+    "TC-LOGIN-007/20261220T175651208_firefox_a3_ui_products_signed_out.jpg",
+    "TC-LOGIN-007/20261220T175651208_firefox_a3_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "login": {
+      "path": "/",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    },
+    "afterLogout": {
+      "path": "/login",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null
+    },
+    "products": {
+      "path": "/products",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null,
+      "adDismissed": true
+    }
+  },
+  "completedAt": "2026-12-20T14:57:01.329Z"
+}

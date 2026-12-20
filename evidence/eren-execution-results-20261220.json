@@ -1,0 +1,968 @@
+{
+  "suite": "Manual Suite v1.0 - 20.12.2026",
+  "tester": "Muhammed Eren Yanık (Codex-assisted browser execution)",
+  "application": "Automation Exercise (site as deployed on 20 December 2026)",
+  "operatingSystem": "Windows 11 build 26300",
+  "startedAt": "2026-12-20T14:51:46.257Z",
+  "planNotes": [
+    "Browser actions follow the frozen manual test steps and collect actual observations.",
+    "Chrome for Testing and Playwright's Firefox build are run in separate fresh headless browser contexts.",
+    "TC-X2 API requests use the shared TD-X2/TD-API-BASE fields via Node.js FormData; the local API execution was performed by Codex for the case owner, not by Hasan. Postman was not installed.",
+    "Firefox TC-LOGIN-007 had two blocked attempts due to an interstitial advertisement after logout. Recovery uses the visible ad close control, a fresh isolated account and a new smoke check."
+  ],
+  "smoke": [
+    {
+      "id": "20261220T175153218_chrome_a1",
+      "caseId": "SMOKE-F2",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:51:53.218Z",
+      "timeIstanbul": "20/12/2026, 17:51:53",
+      "evidence": [
+        "SMOKE-F2/20261220T175153218_chrome_a1_ui_home.jpg",
+        "SMOKE-F2/20261220T175153218_chrome_a1_ui_cart.jpg",
+        "SMOKE-F2/20261220T175153218_chrome_a1_smoke.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "home": {
+          "path": "/",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        },
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "cart": [
+          {
+            "name": "Blue Top",
+            "quantity": 1,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 500"
+          }
+        ],
+        "apiProductsCount": 34
+      },
+      "completedAt": "2026-12-20T14:52:03.616Z"
+    },
+    {
+      "id": "20261220T175203624_firefox_a1",
+      "caseId": "SMOKE-F2",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:03.624Z",
+      "timeIstanbul": "20/12/2026, 17:52:03",
+      "evidence": [
+        "SMOKE-F2/20261220T175203624_firefox_a1_ui_home.jpg",
+        "SMOKE-F2/20261220T175203624_firefox_a1_ui_cart.jpg",
+        "SMOKE-F2/20261220T175203624_firefox_a1_smoke.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "home": {
+          "path": "/",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        },
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "cart": [
+          {
+            "name": "Blue Top",
+            "quantity": 1,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 500"
+          }
+        ],
+        "apiProductsCount": 34
+      },
+      "completedAt": "2026-12-20T14:52:19.107Z"
+    },
+    {
+      "id": "20261220T175637284_firefox_a3",
+      "caseId": "SMOKE-F2",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a3",
+      "startedAt": "2026-12-20T14:56:37.284Z",
+      "timeIstanbul": "20/12/2026, 17:56:37",
+      "evidence": [
+        "SMOKE-F2/20261220T175637284_firefox_a3_ui_home.jpg",
+        "SMOKE-F2/20261220T175637284_firefox_a3_ui_cart.jpg",
+        "SMOKE-F2/20261220T175637284_firefox_a3_smoke.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "home": {
+          "path": "/",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        },
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "cart": [
+          {
+            "name": "Blue Top",
+            "quantity": 1,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 500"
+          }
+        ],
+        "apiProductsCount": 34
+      },
+      "completedAt": "2026-12-20T14:56:51.200Z"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "20261220T175219121_chrome_a1",
+      "caseId": "TC-LOGIN-001",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:19.121Z",
+      "timeIstanbul": "20/12/2026, 17:52:19",
+      "evidence": [
+        "TC-LOGIN-001/20261220T175219121_chrome_a1_ui_login.jpg",
+        "TC-LOGIN-001/20261220T175219121_chrome_a1_ui_products.jpg",
+        "TC-LOGIN-001/20261220T175219121_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "products": {
+          "path": "/products",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:52:26.962Z"
+    },
+    {
+      "id": "20261220T175226970_chrome_a1",
+      "caseId": "TC-LOGIN-002",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:26.970Z",
+      "timeIstanbul": "20/12/2026, 17:52:26",
+      "evidence": [
+        "TC-LOGIN-002/20261220T175226970_chrome_a1_ui_rejection.jpg",
+        "TC-LOGIN-002/20261220T175226970_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:52:29.791Z"
+    },
+    {
+      "id": "20261220T175229809_chrome_a1",
+      "caseId": "TC-LOGIN-003",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:29.809Z",
+      "timeIstanbul": "20/12/2026, 17:52:29",
+      "evidence": [
+        "TC-LOGIN-003/20261220T175229809_chrome_a1_ui_rejection.jpg",
+        "TC-LOGIN-003/20261220T175229809_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:52:33.200Z"
+    },
+    {
+      "id": "20261220T175233217_chrome_a1",
+      "caseId": "TC-LOGIN-004",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:33.217Z",
+      "timeIstanbul": "20/12/2026, 17:52:33",
+      "evidence": [
+        "TC-LOGIN-004/20261220T175233217_chrome_a1_ui_rejection.jpg",
+        "TC-LOGIN-004/20261220T175233217_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:52:35.496Z"
+    },
+    {
+      "id": "20261220T175235508_chrome_a1",
+      "caseId": "TC-LOGIN-005",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:35.508Z",
+      "timeIstanbul": "20/12/2026, 17:52:35",
+      "evidence": [
+        "TC-LOGIN-005/20261220T175235508_chrome_a1_ui_domain_case.jpg",
+        "TC-LOGIN-005/20261220T175235508_chrome_a1_ui_fail.jpg",
+        "TC-LOGIN-005/20261220T175235508_chrome_a1_observations.json"
+      ],
+      "notes": [
+        "Uppercase-domain login did not identify Eren Test."
+      ],
+      "verdict": "Fail",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:52:37.962Z"
+    },
+    {
+      "id": "20261220T175237969_chrome_a2",
+      "caseId": "TC-LOGIN-005",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a2",
+      "startedAt": "2026-12-20T14:52:37.969Z",
+      "timeIstanbul": "20/12/2026, 17:52:37",
+      "evidence": [
+        "TC-LOGIN-005/20261220T175237969_chrome_a2_ui_domain_case.jpg",
+        "TC-LOGIN-005/20261220T175237969_chrome_a2_ui_fail.jpg",
+        "TC-LOGIN-005/20261220T175237969_chrome_a2_observations.json"
+      ],
+      "notes": [
+        "Uppercase-domain login did not identify Eren Test."
+      ],
+      "verdict": "Fail",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:52:40.514Z"
+    },
+    {
+      "id": "20261220T175240530_chrome_a1",
+      "caseId": "TC-LOGIN-006",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:40.530Z",
+      "timeIstanbul": "20/12/2026, 17:52:40",
+      "evidence": [
+        "TC-LOGIN-006/20261220T175240530_chrome_a1_ui_required_password.jpg",
+        "TC-LOGIN-006/20261220T175240530_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "required": true,
+        "valueMissing": true,
+        "validationMessage": "Lütfen bu alanı doldurun.",
+        "invalidEventCount": 1,
+        "passwordFocused": true,
+        "loginPostRequests": 0,
+        "header": {
+          "path": "/login",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:52:43.674Z"
+    },
+    {
+      "id": "20261220T175243685_chrome_a1",
+      "caseId": "TC-LOGIN-007",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:43.685Z",
+      "timeIstanbul": "20/12/2026, 17:52:43",
+      "evidence": [
+        "TC-LOGIN-007/20261220T175243685_chrome_a1_ui_signed_in.jpg",
+        "TC-LOGIN-007/20261220T175243685_chrome_a1_ui_signed_out.jpg",
+        "TC-LOGIN-007/20261220T175243685_chrome_a1_ui_products_signed_out.jpg",
+        "TC-LOGIN-007/20261220T175243685_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "afterLogout": {
+          "path": "/login",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        },
+        "products": {
+          "path": "/products",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:52:52.087Z"
+    },
+    {
+      "id": "20261220T175252095_chrome_a1",
+      "caseId": "TC-LOGIN-008",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:52:52.095Z",
+      "timeIstanbul": "20/12/2026, 17:52:52",
+      "evidence": [
+        "TC-LOGIN-008/20261220T175252095_chrome_a1_ui_cart_before_login.jpg",
+        "TC-LOGIN-008/20261220T175252095_chrome_a1_ui_cart_after_login.jpg",
+        "TC-LOGIN-008/20261220T175252095_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "before": [
+          {
+            "name": "Blue Top",
+            "quantity": 2,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 1000"
+          },
+          {
+            "name": "Men Tshirt",
+            "quantity": 1,
+            "unitPrice": "Rs. 400",
+            "lineTotal": "Rs. 400"
+          }
+        ],
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "after": [
+          {
+            "name": "Blue Top",
+            "quantity": 2,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 1000"
+          },
+          {
+            "name": "Men Tshirt",
+            "quantity": 1,
+            "unitPrice": "Rs. 400",
+            "lineTotal": "Rs. 400"
+          }
+        ],
+        "afterHeader": {
+          "path": "/view_cart",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:53:06.122Z"
+    },
+    {
+      "id": "20261220T175306128_chrome_a1",
+      "caseId": "TC-X2",
+      "browser": "Google Chrome for Testing 159.0.8154.112",
+      "browserName": "chrome",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:06.128Z",
+      "timeIstanbul": "20/12/2026, 17:53:06",
+      "evidence": [
+        "TC-X2/20261220T175306128_chrome_a1_api.json",
+        "TC-X2/20261220T175306128_chrome_a1_ui_api_account_ui_login.jpg",
+        "TC-X2/20261220T175306128_chrome_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "unusedAddressCheck": {
+          "httpStatus": 200,
+          "responseCode": 404,
+          "message": "Account not found with this email, try another email!"
+        },
+        "api": {
+          "httpStatus": 200,
+          "responseCode": 201,
+          "message": "User created!"
+        },
+        "ui": {
+          "path": "/",
+          "signedInHeader": "Logged in as Demo Nine",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        }
+      },
+      "completedAt": "2026-12-20T14:53:12.994Z"
+    },
+    {
+      "id": "20261220T175313018_firefox_a1",
+      "caseId": "TC-LOGIN-001",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:13.018Z",
+      "timeIstanbul": "20/12/2026, 17:53:13",
+      "evidence": [
+        "TC-LOGIN-001/20261220T175313018_firefox_a1_ui_login.jpg",
+        "TC-LOGIN-001/20261220T175313018_firefox_a1_ui_products.jpg",
+        "TC-LOGIN-001/20261220T175313018_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "products": {
+          "path": "/products",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:53:24.274Z"
+    },
+    {
+      "id": "20261220T175324284_firefox_a1",
+      "caseId": "TC-LOGIN-002",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:24.284Z",
+      "timeIstanbul": "20/12/2026, 17:53:24",
+      "evidence": [
+        "TC-LOGIN-002/20261220T175324284_firefox_a1_ui_rejection.jpg",
+        "TC-LOGIN-002/20261220T175324284_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:53:27.758Z"
+    },
+    {
+      "id": "20261220T175327772_firefox_a1",
+      "caseId": "TC-LOGIN-003",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:27.772Z",
+      "timeIstanbul": "20/12/2026, 17:53:27",
+      "evidence": [
+        "TC-LOGIN-003/20261220T175327772_firefox_a1_ui_rejection.jpg",
+        "TC-LOGIN-003/20261220T175327772_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:53:30.837Z"
+    },
+    {
+      "id": "20261220T175330843_firefox_a1",
+      "caseId": "TC-LOGIN-004",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:30.843Z",
+      "timeIstanbul": "20/12/2026, 17:53:30",
+      "evidence": [
+        "TC-LOGIN-004/20261220T175330843_firefox_a1_ui_rejection.jpg",
+        "TC-LOGIN-004/20261220T175330843_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:53:33.709Z"
+    },
+    {
+      "id": "20261220T175333715_firefox_a1",
+      "caseId": "TC-LOGIN-005",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:33.715Z",
+      "timeIstanbul": "20/12/2026, 17:53:33",
+      "evidence": [
+        "TC-LOGIN-005/20261220T175333715_firefox_a1_ui_domain_case.jpg",
+        "TC-LOGIN-005/20261220T175333715_firefox_a1_ui_fail.jpg",
+        "TC-LOGIN-005/20261220T175333715_firefox_a1_observations.json"
+      ],
+      "notes": [
+        "Uppercase-domain login did not identify Eren Test."
+      ],
+      "verdict": "Fail",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:53:36.292Z"
+    },
+    {
+      "id": "20261220T175336300_firefox_a2",
+      "caseId": "TC-LOGIN-005",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a2",
+      "startedAt": "2026-12-20T14:53:36.300Z",
+      "timeIstanbul": "20/12/2026, 17:53:36",
+      "evidence": [
+        "TC-LOGIN-005/20261220T175336300_firefox_a2_ui_domain_case.jpg",
+        "TC-LOGIN-005/20261220T175336300_firefox_a2_ui_fail.jpg",
+        "TC-LOGIN-005/20261220T175336300_firefox_a2_observations.json"
+      ],
+      "notes": [
+        "Uppercase-domain login did not identify Eren Test."
+      ],
+      "verdict": "Fail",
+      "actual": {
+        "path": "/login",
+        "signedInHeader": null,
+        "signupLogin": true,
+        "logout": false,
+        "error": "Your email or password is incorrect!",
+        "loginHttpStatus": 200
+      },
+      "completedAt": "2026-12-20T14:53:39.298Z"
+    },
+    {
+      "id": "20261220T175339307_firefox_a1",
+      "caseId": "TC-LOGIN-006",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:39.307Z",
+      "timeIstanbul": "20/12/2026, 17:53:39",
+      "evidence": [
+        "TC-LOGIN-006/20261220T175339307_firefox_a1_ui_required_password.jpg",
+        "TC-LOGIN-006/20261220T175339307_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "required": true,
+        "valueMissing": true,
+        "validationMessage": "Please fill out this field.",
+        "invalidEventCount": 1,
+        "passwordFocused": true,
+        "loginPostRequests": 0,
+        "header": {
+          "path": "/login",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:53:43.754Z"
+    },
+    {
+      "id": "20261220T175343762_firefox_a1",
+      "caseId": "TC-LOGIN-007",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:53:43.762Z",
+      "timeIstanbul": "20/12/2026, 17:53:43",
+      "evidence": [
+        "TC-LOGIN-007/20261220T175343762_firefox_a1_ui_signed_in.jpg",
+        "TC-LOGIN-007/20261220T175343762_firefox_a1_ui_signed_out.jpg",
+        "TC-LOGIN-007/20261220T175343762_firefox_a1_ui_blocked.jpg",
+        "TC-LOGIN-007/20261220T175343762_firefox_a1_observations.json"
+      ],
+      "notes": [
+        "page.waitForURL: Timeout 20000ms exceeded."
+      ],
+      "verdict": "Blocked",
+      "actual": {
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "afterLogout": {
+          "path": "/login",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:54:14.676Z"
+    },
+    {
+      "id": "20261220T175414684_firefox_a2",
+      "caseId": "TC-LOGIN-007",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a2",
+      "startedAt": "2026-12-20T14:54:14.684Z",
+      "timeIstanbul": "20/12/2026, 17:54:14",
+      "evidence": [
+        "TC-LOGIN-007/20261220T175414684_firefox_a2_ui_signed_in.jpg",
+        "TC-LOGIN-007/20261220T175414684_firefox_a2_ui_signed_out.jpg",
+        "TC-LOGIN-007/20261220T175414684_firefox_a2_ui_blocked.jpg",
+        "TC-LOGIN-007/20261220T175414684_firefox_a2_observations.json"
+      ],
+      "notes": [
+        "page.waitForURL: Timeout 20000ms exceeded."
+      ],
+      "verdict": "Blocked",
+      "actual": {
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "afterLogout": {
+          "path": "/login",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:54:43.786Z"
+    },
+    {
+      "id": "20261220T175443794_firefox_a1",
+      "caseId": "TC-LOGIN-008",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:54:43.794Z",
+      "timeIstanbul": "20/12/2026, 17:54:43",
+      "evidence": [
+        "TC-LOGIN-008/20261220T175443794_firefox_a1_ui_cart_before_login.jpg",
+        "TC-LOGIN-008/20261220T175443794_firefox_a1_ui_cart_after_login.jpg",
+        "TC-LOGIN-008/20261220T175443794_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "before": [
+          {
+            "name": "Blue Top",
+            "quantity": 2,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 1000"
+          },
+          {
+            "name": "Men Tshirt",
+            "quantity": 1,
+            "unitPrice": "Rs. 400",
+            "lineTotal": "Rs. 400"
+          }
+        ],
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "after": [
+          {
+            "name": "Blue Top",
+            "quantity": 2,
+            "unitPrice": "Rs. 500",
+            "lineTotal": "Rs. 1000"
+          },
+          {
+            "name": "Men Tshirt",
+            "quantity": 1,
+            "unitPrice": "Rs. 400",
+            "lineTotal": "Rs. 400"
+          }
+        ],
+        "afterHeader": {
+          "path": "/view_cart",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null
+        }
+      },
+      "completedAt": "2026-12-20T14:55:07.113Z"
+    },
+    {
+      "id": "20261220T175507122_firefox_a1",
+      "caseId": "TC-X2",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a1",
+      "startedAt": "2026-12-20T14:55:07.122Z",
+      "timeIstanbul": "20/12/2026, 17:55:07",
+      "evidence": [
+        "TC-X2/20261220T175507122_firefox_a1_api.json",
+        "TC-X2/20261220T175507122_firefox_a1_ui_api_account_ui_login.jpg",
+        "TC-X2/20261220T175507122_firefox_a1_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "unusedAddressCheck": {
+          "httpStatus": 200,
+          "responseCode": 404,
+          "message": "Account not found with this email, try another email!"
+        },
+        "api": {
+          "httpStatus": 200,
+          "responseCode": 201,
+          "message": "User created!"
+        },
+        "ui": {
+          "path": "/",
+          "signedInHeader": "Logged in as Demo Nine",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        }
+      },
+      "completedAt": "2026-12-20T14:55:14.934Z"
+    },
+    {
+      "id": "20261220T175651208_firefox_a3",
+      "caseId": "TC-LOGIN-007",
+      "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+      "browserName": "firefox",
+      "attempt": "a3",
+      "startedAt": "2026-12-20T14:56:51.208Z",
+      "timeIstanbul": "20/12/2026, 17:56:51",
+      "evidence": [
+        "TC-LOGIN-007/20261220T175651208_firefox_a3_ui_signed_in.jpg",
+        "TC-LOGIN-007/20261220T175651208_firefox_a3_ui_signed_out.jpg",
+        "TC-LOGIN-007/20261220T175651208_firefox_a3_ui_products_signed_out.jpg",
+        "TC-LOGIN-007/20261220T175651208_firefox_a3_observations.json"
+      ],
+      "notes": [],
+      "verdict": "Pass",
+      "actual": {
+        "login": {
+          "path": "/",
+          "signedInHeader": "Logged in as Eren Test",
+          "signupLogin": false,
+          "logout": true,
+          "error": null,
+          "loginHttpStatus": 302
+        },
+        "afterLogout": {
+          "path": "/login",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null
+        },
+        "products": {
+          "path": "/products",
+          "signedInHeader": null,
+          "signupLogin": true,
+          "logout": false,
+          "error": null,
+          "adDismissed": true
+        }
+      },
+      "completedAt": "2026-12-20T14:57:01.329Z"
+    }
+  ],
+  "cleanup": [
+    {
+      "name": "Eren Test",
+      "api": {
+        "httpStatus": 200,
+        "responseCode": 200,
+        "message": "Account deleted!"
+      }
+    },
+    {
+      "name": "Demo Nine",
+      "api": {
+        "httpStatus": 200,
+        "responseCode": 200,
+        "message": "Account deleted!"
+      }
+    },
+    {
+      "name": "Demo Nine",
+      "api": {
+        "httpStatus": 200,
+        "responseCode": 200,
+        "message": "Account deleted!"
+      }
+    },
+    {
+      "name": "Eren Test",
+      "api": {
+        "httpStatus": 200,
+        "responseCode": 200,
+        "message": "Account deleted!"
+      }
+    }
+  ],
+  "apiSmoke": {
+    "httpStatus": 200,
+    "responseCode": 200,
+    "productCount": 34,
+    "observedAt": "2026-12-20T14:51:47.275Z"
+  },
+  "dataSetup": {
+    "registeredAddressCheck": {
+      "httpStatus": 200,
+      "responseCode": 404,
+      "message": "Account not found with this email, try another email!"
+    },
+    "unknownAddressCheck": {
+      "httpStatus": 200,
+      "responseCode": 404,
+      "message": "Account not found with this email, try another email!"
+    },
+    "registration": {
+      "httpStatus": 200,
+      "responseCode": 201,
+      "message": "User created!"
+    }
+  },
+  "finishedAt": "2026-12-20T14:57:02.924Z",
+  "recoverySetups": [
+    {
+      "registeredAddressCheck": {
+        "httpStatus": 200,
+        "responseCode": 404,
+        "message": "Account not found with this email, try another email!"
+      },
+      "unknownAddressCheck": {
+        "httpStatus": 200,
+        "responseCode": 404,
+        "message": "Account not found with this email, try another email!"
+      },
+      "registration": {
+        "httpStatus": 200,
+        "responseCode": 201,
+        "message": "User created!"
+      }
+    }
+  ],
+  "recoveryApiSmoke": {
+    "httpStatus": 200,
+    "responseCode": 200,
+    "productCount": 34,
+    "observedAt": "2026-12-20T14:56:34.617Z"
+  }
+}

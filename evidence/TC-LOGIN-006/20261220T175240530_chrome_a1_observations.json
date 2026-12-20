@@ -1,0 +1,31 @@
+{
+  "id": "20261220T175240530_chrome_a1",
+  "caseId": "TC-LOGIN-006",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:52:40.530Z",
+  "timeIstanbul": "20/12/2026, 17:52:40",
+  "evidence": [
+    "TC-LOGIN-006/20261220T175240530_chrome_a1_ui_required_password.jpg",
+    "TC-LOGIN-006/20261220T175240530_chrome_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "required": true,
+    "valueMissing": true,
+    "validationMessage": "Lütfen bu alanı doldurun.",
+    "invalidEventCount": 1,
+    "passwordFocused": true,
+    "loginPostRequests": 0,
+    "header": {
+      "path": "/login",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null
+    }
+  },
+  "completedAt": "2026-12-20T14:52:43.674Z"
+}

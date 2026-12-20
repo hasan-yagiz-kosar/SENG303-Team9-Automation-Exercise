@@ -1,0 +1,62 @@
+{
+  "id": "20261220T175252095_chrome_a1",
+  "caseId": "TC-LOGIN-008",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:52:52.095Z",
+  "timeIstanbul": "20/12/2026, 17:52:52",
+  "evidence": [
+    "TC-LOGIN-008/20261220T175252095_chrome_a1_ui_cart_before_login.jpg",
+    "TC-LOGIN-008/20261220T175252095_chrome_a1_ui_cart_after_login.jpg",
+    "TC-LOGIN-008/20261220T175252095_chrome_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "before": [
+      {
+        "name": "Blue Top",
+        "quantity": 2,
+        "unitPrice": "Rs. 500",
+        "lineTotal": "Rs. 1000"
+      },
+      {
+        "name": "Men Tshirt",
+        "quantity": 1,
+        "unitPrice": "Rs. 400",
+        "lineTotal": "Rs. 400"
+      }
+    ],
+    "login": {
+      "path": "/",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    },
+    "after": [
+      {
+        "name": "Blue Top",
+        "quantity": 2,
+        "unitPrice": "Rs. 500",
+        "lineTotal": "Rs. 1000"
+      },
+      {
+        "name": "Men Tshirt",
+        "quantity": 1,
+        "unitPrice": "Rs. 400",
+        "lineTotal": "Rs. 400"
+      }
+    ],
+    "afterHeader": {
+      "path": "/view_cart",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null
+    }
+  },
+  "completedAt": "2026-12-20T14:53:06.122Z"
+}

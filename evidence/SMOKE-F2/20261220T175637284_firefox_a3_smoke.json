@@ -1,0 +1,42 @@
+{
+  "id": "20261220T175637284_firefox_a3",
+  "caseId": "SMOKE-F2",
+  "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+  "browserName": "firefox",
+  "attempt": "a3",
+  "startedAt": "2026-12-20T14:56:37.284Z",
+  "timeIstanbul": "20/12/2026, 17:56:37",
+  "evidence": [
+    "SMOKE-F2/20261220T175637284_firefox_a3_ui_home.jpg",
+    "SMOKE-F2/20261220T175637284_firefox_a3_ui_cart.jpg"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "home": {
+      "path": "/",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null
+    },
+    "login": {
+      "path": "/",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    },
+    "cart": [
+      {
+        "name": "Blue Top",
+        "quantity": 1,
+        "unitPrice": "Rs. 500",
+        "lineTotal": "Rs. 500"
+      }
+    ],
+    "apiProductsCount": 34
+  },
+  "completedAt": "2026-12-20T14:56:51.200Z"
+}

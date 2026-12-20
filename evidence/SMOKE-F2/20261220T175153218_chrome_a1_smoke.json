@@ -1,0 +1,42 @@
+{
+  "id": "20261220T175153218_chrome_a1",
+  "caseId": "SMOKE-F2",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:51:53.218Z",
+  "timeIstanbul": "20/12/2026, 17:51:53",
+  "evidence": [
+    "SMOKE-F2/20261220T175153218_chrome_a1_ui_home.jpg",
+    "SMOKE-F2/20261220T175153218_chrome_a1_ui_cart.jpg"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "home": {
+      "path": "/",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null
+    },
+    "login": {
+      "path": "/",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    },
+    "cart": [
+      {
+        "name": "Blue Top",
+        "quantity": 1,
+        "unitPrice": "Rs. 500",
+        "lineTotal": "Rs. 500"
+      }
+    ],
+    "apiProductsCount": 34
+  },
+  "completedAt": "2026-12-20T14:52:03.616Z"
+}

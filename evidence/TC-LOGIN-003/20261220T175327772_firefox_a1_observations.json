@@ -1,0 +1,24 @@
+{
+  "id": "20261220T175327772_firefox_a1",
+  "caseId": "TC-LOGIN-003",
+  "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+  "browserName": "firefox",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:53:27.772Z",
+  "timeIstanbul": "20/12/2026, 17:53:27",
+  "evidence": [
+    "TC-LOGIN-003/20261220T175327772_firefox_a1_ui_rejection.jpg",
+    "TC-LOGIN-003/20261220T175327772_firefox_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "path": "/login",
+    "signedInHeader": null,
+    "signupLogin": true,
+    "logout": false,
+    "error": "Your email or password is incorrect!",
+    "loginHttpStatus": 200
+  },
+  "completedAt": "2026-12-20T14:53:30.837Z"
+}

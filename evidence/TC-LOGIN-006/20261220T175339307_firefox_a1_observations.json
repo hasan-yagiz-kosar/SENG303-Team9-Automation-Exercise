@@ -1,0 +1,31 @@
+{
+  "id": "20261220T175339307_firefox_a1",
+  "caseId": "TC-LOGIN-006",
+  "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+  "browserName": "firefox",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:53:39.307Z",
+  "timeIstanbul": "20/12/2026, 17:53:39",
+  "evidence": [
+    "TC-LOGIN-006/20261220T175339307_firefox_a1_ui_required_password.jpg",
+    "TC-LOGIN-006/20261220T175339307_firefox_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "required": true,
+    "valueMissing": true,
+    "validationMessage": "Please fill out this field.",
+    "invalidEventCount": 1,
+    "passwordFocused": true,
+    "loginPostRequests": 0,
+    "header": {
+      "path": "/login",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null
+    }
+  },
+  "completedAt": "2026-12-20T14:53:43.754Z"
+}

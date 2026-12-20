@@ -1,0 +1,35 @@
+{
+  "runId": "20261220T175507122_firefox_a1",
+  "observedAt": "2026-12-20T14:55:08.645Z",
+  "request": {
+    "method": "POST",
+    "url": "https://automationexercise.com/api/createAccount",
+    "contentType": "multipart/form-data",
+    "values": {
+      "title": "Mr",
+      "firstname": "Demo",
+      "lastname": "Nine",
+      "birth_date": "15",
+      "birth_month": "5",
+      "birth_year": "1995",
+      "company": "Example Lab",
+      "address1": "100 Example Lane",
+      "address2": "Unit 9",
+      "country": "United States",
+      "zipcode": "94043",
+      "state": "California",
+      "city": "Testville",
+      "mobile_number": "2025550142",
+      "name": "Demo Nine",
+      "email": "[TD-X2 resolved locally]",
+      "password": "[redacted]"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "responseCode": 201,
+    "message": "User created!"
+  },
+  "tool": "Node.js v24.19.0 fetch/FormData",
+  "note": "API step performed by Codex on behalf of the case owner using TD-X2 and TD-API-BASE."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "20261220T175219121_chrome_a1",
+  "caseId": "TC-LOGIN-001",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:52:19.121Z",
+  "timeIstanbul": "20/12/2026, 17:52:19",
+  "evidence": [
+    "TC-LOGIN-001/20261220T175219121_chrome_a1_ui_login.jpg",
+    "TC-LOGIN-001/20261220T175219121_chrome_a1_ui_products.jpg",
+    "TC-LOGIN-001/20261220T175219121_chrome_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "login": {
+      "path": "/",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    },
+    "products": {
+      "path": "/products",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null
+    }
+  },
+  "completedAt": "2026-12-20T14:52:26.962Z"
+}

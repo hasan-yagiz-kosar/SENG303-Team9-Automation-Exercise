@@ -1,0 +1,24 @@
+{
+  "id": "20261220T175233217_chrome_a1",
+  "caseId": "TC-LOGIN-004",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:52:33.217Z",
+  "timeIstanbul": "20/12/2026, 17:52:33",
+  "evidence": [
+    "TC-LOGIN-004/20261220T175233217_chrome_a1_ui_rejection.jpg",
+    "TC-LOGIN-004/20261220T175233217_chrome_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "path": "/login",
+    "signedInHeader": null,
+    "signupLogin": true,
+    "logout": false,
+    "error": "Your email or password is incorrect!",
+    "loginHttpStatus": 200
+  },
+  "completedAt": "2026-12-20T14:52:35.496Z"
+}

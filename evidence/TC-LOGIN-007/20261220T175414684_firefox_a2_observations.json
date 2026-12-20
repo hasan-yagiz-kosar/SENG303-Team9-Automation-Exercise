@@ -1,0 +1,37 @@
+{
+  "id": "20261220T175414684_firefox_a2",
+  "caseId": "TC-LOGIN-007",
+  "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+  "browserName": "firefox",
+  "attempt": "a2",
+  "startedAt": "2026-12-20T14:54:14.684Z",
+  "timeIstanbul": "20/12/2026, 17:54:14",
+  "evidence": [
+    "TC-LOGIN-007/20261220T175414684_firefox_a2_ui_signed_in.jpg",
+    "TC-LOGIN-007/20261220T175414684_firefox_a2_ui_signed_out.jpg",
+    "TC-LOGIN-007/20261220T175414684_firefox_a2_ui_blocked.jpg",
+    "TC-LOGIN-007/20261220T175414684_firefox_a2_observations.json"
+  ],
+  "notes": [
+    "page.waitForURL: Timeout 20000ms exceeded."
+  ],
+  "verdict": "Blocked",
+  "actual": {
+    "login": {
+      "path": "/",
+      "signedInHeader": "Logged in as Eren Test",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    },
+    "afterLogout": {
+      "path": "/login",
+      "signedInHeader": null,
+      "signupLogin": true,
+      "logout": false,
+      "error": null
+    }
+  },
+  "completedAt": "2026-12-20T14:54:43.786Z"
+}

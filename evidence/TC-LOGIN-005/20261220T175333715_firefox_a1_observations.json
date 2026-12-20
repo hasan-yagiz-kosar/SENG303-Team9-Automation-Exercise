@@ -1,0 +1,27 @@
+{
+  "id": "20261220T175333715_firefox_a1",
+  "caseId": "TC-LOGIN-005",
+  "browser": "Mozilla Firefox (Playwright build) 162.0.1",
+  "browserName": "firefox",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:53:33.715Z",
+  "timeIstanbul": "20/12/2026, 17:53:33",
+  "evidence": [
+    "TC-LOGIN-005/20261220T175333715_firefox_a1_ui_domain_case.jpg",
+    "TC-LOGIN-005/20261220T175333715_firefox_a1_ui_fail.jpg",
+    "TC-LOGIN-005/20261220T175333715_firefox_a1_observations.json"
+  ],
+  "notes": [
+    "Uppercase-domain login did not identify Eren Test."
+  ],
+  "verdict": "Fail",
+  "actual": {
+    "path": "/login",
+    "signedInHeader": null,
+    "signupLogin": true,
+    "logout": false,
+    "error": "Your email or password is incorrect!",
+    "loginHttpStatus": 200
+  },
+  "completedAt": "2026-12-20T14:53:36.292Z"
+}

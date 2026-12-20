@@ -1,0 +1,37 @@
+{
+  "id": "20261220T175306128_chrome_a1",
+  "caseId": "TC-X2",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a1",
+  "startedAt": "2026-12-20T14:53:06.128Z",
+  "timeIstanbul": "20/12/2026, 17:53:06",
+  "evidence": [
+    "TC-X2/20261220T175306128_chrome_a1_api.json",
+    "TC-X2/20261220T175306128_chrome_a1_ui_api_account_ui_login.jpg",
+    "TC-X2/20261220T175306128_chrome_a1_observations.json"
+  ],
+  "notes": [],
+  "verdict": "Pass",
+  "actual": {
+    "unusedAddressCheck": {
+      "httpStatus": 200,
+      "responseCode": 404,
+      "message": "Account not found with this email, try another email!"
+    },
+    "api": {
+      "httpStatus": 200,
+      "responseCode": 201,
+      "message": "User created!"
+    },
+    "ui": {
+      "path": "/",
+      "signedInHeader": "Logged in as Demo Nine",
+      "signupLogin": false,
+      "logout": true,
+      "error": null,
+      "loginHttpStatus": 302
+    }
+  },
+  "completedAt": "2026-12-20T14:53:12.994Z"
+}

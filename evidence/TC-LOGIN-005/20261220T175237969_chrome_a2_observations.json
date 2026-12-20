@@ -1,0 +1,27 @@
+{
+  "id": "20261220T175237969_chrome_a2",
+  "caseId": "TC-LOGIN-005",
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browserName": "chrome",
+  "attempt": "a2",
+  "startedAt": "2026-12-20T14:52:37.969Z",
+  "timeIstanbul": "20/12/2026, 17:52:37",
+  "evidence": [
+    "TC-LOGIN-005/20261220T175237969_chrome_a2_ui_domain_case.jpg",
+    "TC-LOGIN-005/20261220T175237969_chrome_a2_ui_fail.jpg",
+    "TC-LOGIN-005/20261220T175237969_chrome_a2_observations.json"
+  ],
+  "notes": [
+    "Uppercase-domain login did not identify Eren Test."
+  ],
+  "verdict": "Fail",
+  "actual": {
+    "path": "/login",
+    "signedInHeader": null,
+    "signupLogin": true,
+    "logout": false,
+    "error": "Your email or password is incorrect!",
+    "loginHttpStatus": 200
+  },
+  "completedAt": "2026-12-20T14:52:40.514Z"
+}
